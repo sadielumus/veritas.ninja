@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Philosophers of Science: A Conversational Timeline</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,300;1,8..60,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="philosopher.css" />
+  <link rel="stylesheet" href="debate.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <svg class="brand-logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Dialectic timeline logo">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M8 20 Q14 10 20 20 Q26 30 32 20" stroke="currentColor" stroke-width="1.5" fill="none"/>
+          <circle cx="8" cy="20" r="2.5" fill="currentColor"/>
+          <circle cx="20" cy="20" r="2.5" fill="currentColor"/>
+          <circle cx="32" cy="20" r="2.5" fill="currentColor"/>
+        </svg>
+        <span class="brand-name">Philosophers of Science</span>
+      </div>
+      <div class="header-controls">
+        <span class="header-subtitle">A Conversational Timeline</span>
+        <button class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- INTRO PANEL -->
+  <section class="intro-section">
+    <div class="intro-inner">
+      <p class="intro-kicker">A Structured Dialectic</p>
+      <h1 class="intro-heading">What counts as scientific knowledge, and how does it change?</h1>
+      <p class="intro-body">Four philosophers argue across two millennia. Each responds to a specific gap in the position before them. Positions develop through critique, revision, and rupture — not summary or survey.</p>
+      <div class="intro-meta">
+        <span class="meta-pill">Aristotle</span>
+        <span class="meta-arrow">→</span>
+        <span class="meta-pill">Bacon</span>
+        <span class="meta-arrow">→</span>
+        <span class="meta-pill">Hume</span>
+        <span class="meta-arrow">→</span>
+        <span class="meta-pill">Kant</span>
+        <span class="meta-arrow">→</span>
+        <span class="meta-pill">Popper</span>
+        <span class="meta-arrow">→</span>
+        <span class="meta-pill">Kuhn</span>
+        <span class="meta-arrow">→</span>
+        <span class="meta-pill">Lakatos</span>
+        <span class="meta-arrow">→</span>
+        <span class="meta-pill">Feyerabend</span>
+      </div>
+      <div class="intro-nav-hint">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        <span>Navigate using the timeline below, or scroll</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE NAV -->
+  <nav class="timeline-nav" id="timeline-nav" aria-label="Segment navigation">
+    <div class="timeline-nav-inner">
+      <button class="tl-btn active" data-target="profiles" aria-pressed="true">
+        <span class="tl-btn-act">Act I</span>
+        <span class="tl-btn-label">Philosopher Profiles</span>
+      </button>
+      <div class="tl-connector"></div>
+      <button class="tl-btn" data-target="seg1" aria-pressed="false">
+        <span class="tl-btn-act">Segment 1</span>
+        <span class="tl-btn-label">Bacon responds to Aristotle</span>
+      </button>
+      <div class="tl-connector"></div>
+      <button class="tl-btn" data-target="seg2" aria-pressed="false">
+        <span class="tl-btn-act">Segment 2</span>
+        <span class="tl-btn-label">Hume responds to Bacon</span>
+      </button>
+      <div class="tl-connector"></div>
+      <button class="tl-btn" data-target="seg3" aria-pressed="false">
+        <span class="tl-btn-act">Segment 3</span>
+        <span class="tl-btn-label">Kant responds to Hume</span>
+      </button>
+      <div class="tl-connector"></div>
+      <button class="tl-btn" data-target="profiles2" aria-pressed="false">
+        <span class="tl-btn-act">Act III–V</span>
+        <span class="tl-btn-label">Popper · Kuhn · Lakatos · Feyerabend</span>
+      </button>
+      <div class="tl-connector"></div>
+      <button class="tl-btn" data-target="seg4" aria-pressed="false">
+        <span class="tl-btn-act">Segment 4</span>
+        <span class="tl-btn-label">Popper responds to Kant</span>
+      </button>
+      <div class="tl-connector"></div>
+      <button class="tl-btn" data-target="seg5" aria-pressed="false">
+        <span class="tl-btn-act">Segment 5</span>
+        <span class="tl-btn-label">Kuhn responds to Popper</span>
+      </button>
+      <div class="tl-connector"></div>
+      <button class="tl-btn" data-target="seg6" aria-pressed="false">
+        <span class="tl-btn-act">Segment 6</span>
+        <span class="tl-btn-label">Lakatos responds to Kuhn</span>
+      </button>
+      <div class="tl-connector"></div>
+      <button class="tl-btn" data-target="seg7" aria-pressed="false">
+        <span class="tl-btn-act">Segment 7</span>
+        <span class="tl-btn-label">Feyerabend responds to Lakatos</span>
+      </button>
+      <div class="tl-connector"></div>
+      <button class="tl-btn" data-target="tensions" aria-pressed="false">
+        <span class="tl-btn-act">Synthesis</span>
+        <span class="tl-btn-label">Recurring Tensions</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- ===== SECTION: PROFILES ===== -->
+    <section class="content-section" id="profiles" data-section="profiles">
+      <div class="section-header">
+        <div class="section-kicker">Act I · Foundations</div>
+        <h2 class="section-title">Philosopher Profiles</h2>
+        <p class="section-desc">Each thinker is rendered as a set of epistemological claims — not biography. Read the profile, then the unresolved tension it hands forward.</p>
+      </div>
+
+      <div class="profile-grid">
+
+        <article class="profile-card" id="aristotle">
+          <div class="profile-era">384–322 BCE</div>
+          <h3 class="profile-name">Aristotle</h3>
+          <div class="profile-tag">Foundations of Demonstration</div>
+          <div class="profile-claims">
+            <h4>Core Claims</h4>
+            <ol>
+              <li>Scientific knowledge (<em>episteme</em>) is demonstrative — to know a thing scientifically is to understand why it <em>must</em> be so, derived from first principles known by intellectual intuition (<em>nous</em>).</li>
+              <li>The syllogism is the canonical form of demonstration: from causally prior premises, conclusions follow with necessity.</li>
+              <li>All four causes — material, formal, efficient, final — are necessary for complete explanation. Omitting final causation misses the most illuminating level.</li>
+              <li>Universal knowledge is reached when the mind recognizes the form present in a sufficiently surveyed range of instances — culminating in direct intellectual apprehension, not probabilistic inference.</li>
+              <li>Nature is teleologically ordered: things have natures, and science discloses the rational structure already present in the world.</li>
+            </ol>
+          </div>
+          <div class="profile-tension">
+            <h4>Unresolved Tension</h4>
+            <p>The certainty of conclusions depends entirely on first principles grasped by intuition — but no method is offered for securing those principles or correcting the intellect when it goes wrong.</p>
+          </div>
+          <div class="profile-handoff">
+            <span class="handoff-label">What Bacon finds intolerable:</span>
+            <p>That Aristotle's first principles are extracted from a mind left unexamined — the instrument of knowledge is assumed accurate before any inventory of its distortions has been made.</p>
+          </div>
+        </article>
+
+        <article class="profile-card" id="bacon">
+          <div class="profile-era">1561–1626</div>
+          <h3 class="profile-name">Francis Bacon</h3>
+          <div class="profile-tag">The Reform of Method</div>
+          <div class="profile-claims">
+            <h4>Core Claims</h4>
+            <ol>
+              <li>The human mind is systematically deformed by four Idols: of the Tribe (species-wide over-generalization), the Cave (individual temperament), the Marketplace (language's distorting power), and the Theatre (received philosophical systems mistaken for reality).</li>
+              <li>Induction must be reformed — simple enumeration is weak. Proper induction requires systematic Tables of Presence, Absence, and Degrees, so the intellect can isolate forms by exclusion.</li>
+              <li>The goal of science is operative: to know the form of a phenomenon is to know the conditions under which it can be produced or suppressed. Knowledge and power coincide.</li>
+              <li>The syllogism cannot discover new truths — it rearranges what the mind already holds. Nature must be questioned directly and patiently.</li>
+              <li>Collaborative, institutionalized inquiry is a necessary condition of the new science; no single mind can survey nature.</li>
+            </ol>
+          </div>
+          <div class="profile-tension">
+            <h4>Unresolved Tension</h4>
+            <p>Bacon assumes that if the idols are cleared and the tables properly constructed, the correct form will emerge — but he never explains why induction from finite instances, however careful, warrants a universal claim about nature.</p>
+          </div>
+          <div class="profile-handoff">
+            <span class="handoff-label">What Hume finds intolerable:</span>
+            <p>That Bacon assumes the rationality of inductive inference as a matter of course — treating the method as self-vindicating — when the logical problem of moving from particular observations to necessary universal laws has never been solved.</p>
+          </div>
+        </article>
+
+        <article class="profile-card" id="hume">
+          <div class="profile-era">1711–1776</div>
+          <h3 class="profile-name">David Hume</h3>
+          <div class="profile-tag">The Skeptical Turn</div>
+          <div class="profile-claims">
+            <h4>Core Claims</h4>
+            <ol>
+              <li>All genuine ideas are derived from prior impressions. Any concept that cannot be traced to a corresponding impression is meaningless or confused.</li>
+              <li>Causal necessity is never observed. Experience delivers only <em>constant conjunction</em>: A has always been followed by B. Necessary connection is a projection of the mind's habit of expectation.</li>
+              <li>Inductive inference has no rational justification. To argue that the future will resemble the past because it always has is to argue in a circle — it presupposes the Principle of Uniformity of Nature, which is exactly what needs to be established.</li>
+              <li>Causation, substance, and the self — the three pillars of traditional metaphysics — dissolve under analysis. What remains is a sequence of impressions bound by association.</li>
+              <li>Philosophy's task is to understand the <em>origin</em> of our beliefs in human nature. Custom and habit are the real foundations of our most confident empirical judgments.</li>
+            </ol>
+          </div>
+          <div class="profile-tension">
+            <h4>Unresolved Tension</h4>
+            <p>Hume's skepticism is practically irresistible — nature compels us to believe in causation even after the philosopher has exposed its illegitimacy. This leaves a fracture between rational justification and unavoidable natural belief that Hume reconciles by appeal to nature rather than reason.</p>
+          </div>
+          <div class="profile-handoff">
+            <span class="handoff-label">What Kant finds intolerable:</span>
+            <p>That Hume's skepticism, taken seriously, would dissolve Newtonian mechanics — the most successful body of knowledge humanity had produced — and replace it with mere habit. A philosophy that cannot account for the necessity of <em>F = ma</em> has, for Kant, refuted itself.</p>
+          </div>
+        </article>
+
+        <article class="profile-card" id="kant">
+          <div class="profile-era">1724–1804</div>
+          <h3 class="profile-name">Immanuel Kant</h3>
+          <div class="profile-tag">The Transcendental Turn</div>
+          <div class="profile-claims">
+            <h4>Core Claims</h4>
+            <ol>
+              <li>The central question is not <em>whether</em> we have synthetic a priori knowledge but <em>how</em> it is possible. Newtonian physics is a standing proof such knowledge exists; philosophy must explain its conditions.</li>
+              <li>The mind is not a passive recipient of experience but an active organizer of it. Sensory intuition is structured by the pure forms of space and time; raw sensation is further organized by the twelve pure concepts of the understanding — the <em>categories</em>.</li>
+              <li>Causality is a condition of the possibility of experience itself — not derived from experience (Hume) nor found ready-made in nature (Aristotle). Without applying the category of causality, the mind cannot constitute a coherent temporal order of events.</li>
+              <li>Legitimate theoretical knowledge is restricted to possible experience — the phenomenal world as structured by intuition and the categories. Applying the categories beyond experience generates systematic illusion, not knowledge.</li>
+              <li>The "Copernican revolution" in philosophy: objects of experience conform to our cognitive faculties, not the reverse. Necessity is relocated from the world to the subject's constitutive activity.</li>
+            </ol>
+          </div>
+          <div class="profile-tension">
+            <h4>Unresolved Tension</h4>
+            <p>If the mind imposes causality on experience, it is no longer discovering the causal structure of nature as it is. The thing-in-itself remains permanently inaccessible — Kant preserves the necessity of causal judgments by severing knowledge from independent reality.</p>
+          </div>
+          <div class="profile-handoff">
+            <span class="handoff-label">What comes next:</span>
+            <p>Post-Kantian philosophy will press this cost relentlessly — either denying the noumenon (idealism) or insisting on it (realism) — and the question of whether the categories are fixed or revisable will drive the next century of debate.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== SECTION: SEGMENT 1 ===== -->
+    <section class="content-section hidden" id="seg1" data-section="seg1">
+      <div class="section-header">
+        <div class="section-kicker">Act I · The Reformation of Method</div>
+        <h2 class="section-title">Segment 1: Bacon responds to Aristotle</h2>
+      </div>
+
+      <div class="segment-layout">
+        <div class="segment-context-col">
+          <div class="context-block">
+            <h3>Historical Problem</h3>
+            <p>By the late sixteenth century, Aristotelian natural philosophy had organized European intellectual life for over a millennium — yet it had produced strikingly little new knowledge of nature. No experimental program, no technology of investigation, no reliable procedure for adjudicating between competing accounts of phenomena. The early achievements of what would become the Scientific Revolution — Copernican heliocentrism, the anatomical work of Vesalius — sharpened the question: <em>how</em> is reliable knowledge of nature to be obtained, and is the inherited logical apparatus up to that task?</p>
+          </div>
+          <div class="context-block">
+            <h3>Position Being Challenged</h3>
+            <p>For Aristotle, science is the activity of a trained intellect grasping necessary connections between essences. The syllogism is the engine of scientific extension; first principles are secured by intellectual intuition after sufficient experience with particulars. The logical form of science is self-certifying — what is needed is the right first principles, grasped by a sufficiently cultivated intelligence.</p>
+          </div>
+          <div class="context-block">
+            <h3>Bacon's Intervention</h3>
+            <p>Bacon's objection is structural, not factual: Aristotle's method begins with the mind as it finds itself, trusting concepts derived from language, tradition, and casual observation — then works them up by syllogistic rearrangement into apparent knowledge. The trouble is that the mind, unaided and unexamined, is a systematically distorted instrument. No degree of logical rigor applied to contaminated starting points can yield knowledge of nature. The reform must precede the construction.</p>
+          </div>
+        </div>
+
+        <div class="segment-dialogue-col">
+          <div class="dialogue-block">
+            <h3>Dialogue</h3>
+            <div class="dialogue-exchange">
+              <div class="dialogue-turn aristotle-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Aristotle</strong>
+                </div>
+                <blockquote>If you wish to know why iron rusts and bronze does not, you must identify the essential natures of these substances — what they are — and derive the difference in behavior from those natures by demonstration. The syllogism guarantees that the conclusion is necessary, not merely probable. What alternative could you propose that preserves this certainty?</blockquote>
+              </div>
+              <div class="dialogue-turn bacon-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Bacon</strong>
+                </div>
+                <blockquote>The certainty you claim is purchased at the cost of novelty. You demonstrate what the mind already contains; you do not discover what nature actually holds. The concepts your syllogism operates on — the "essential nature of iron" — are not extracted from careful observation of iron's behavior under varied conditions; they are inherited words, half-formed notions that the Idol of the Marketplace has dressed up in the costume of definition. Before we speak of demonstration, we must ask: from what source did the premises come?</blockquote>
+              </div>
+              <div class="dialogue-turn aristotle-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Aristotle</strong>
+                </div>
+                <blockquote>You speak as though the intellect were simply passive, receiving impressions like wax. But the intellect has its proper activity: it abstracts the form from matter. Repeated encounter with particulars habituates the intellect until it grasps what is universal in them. I do not trust the untrained mind — that is precisely why I insist on demonstration from genuine first principles, not from common opinion.</blockquote>
+              </div>
+              <div class="dialogue-turn bacon-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Bacon</strong>
+                </div>
+                <blockquote>To say that the trained intellect grasps first principles gives us no procedure for determining <em>when</em> the grasp has been achieved — or for correcting it when it has not. Without an external discipline — systematic tables of instances, methodical exclusion of interfering factors, institutionalized checking of individual judgment — the intellect will always ratify what it was predisposed to find. Method must be a bridle on the understanding, not merely a compliment to its natural powers.</blockquote>
+              </div>
+            </div>
+          </div>
+
+          <div class="shift-block">
+            <h3>Conceptual Shift</h3>
+            <p>The locus of epistemological concern shifts from the logical <em>form</em> of scientific demonstration to the <em>conditions</em> under which reliable knowledge can be generated. Science is no longer a matter of valid inference from known principles; it is a matter of disciplined procedure governing how those principles are established in the first place.</p>
+          </div>
+
+          <div class="resolution-grid">
+            <div class="resolution-block gained">
+              <h4>What This Makes Possible</h4>
+              <p>It becomes thinkable that scientific knowledge is <em>produced</em> rather than <em>perceived</em> — an achievement of organized inquiry under methodological constraints rather than direct apprehension of essences by a cultivated mind. This opens the space for experimental design and institutional science.</p>
+            </div>
+            <div class="resolution-block unresolved">
+              <h4>What Remains Unresolved</h4>
+              <p>Bacon assumes — without argument — that reformed induction can close the gap between finite observation and universal law. He never asks why any number of carefully compiled tables <em>logically entails</em> a conclusion about all future instances. The problem of induction is present but invisible.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: SEGMENT 2 ===== -->
+    <section class="content-section hidden" id="seg2" data-section="seg2">
+      <div class="section-header">
+        <div class="section-kicker">Act II · The Skeptical Turn</div>
+        <h2 class="section-title">Segment 2: Hume responds to Bacon</h2>
+      </div>
+
+      <div class="segment-layout">
+        <div class="segment-context-col">
+          <div class="context-block">
+            <h3>Historical Problem</h3>
+            <p>By the early eighteenth century, the Newtonian synthesis had given natural philosophy both a spectacular success and a troubling feature. Newton's mechanics worked with extraordinary precision — but Newton himself had declined to explain <em>why</em> gravity operated at a distance. The century inherited both the triumph of the method and an unresolved question: what is the epistemic status of Newton's laws? Bacon's practical optimism about induction had not been subjected to logical scrutiny. Hume, following empiricism's implications further than his predecessors were willing to go, turned the critical apparatus directly onto the logic of causal inference.</p>
+          </div>
+          <div class="context-block">
+            <h3>Position Being Challenged</h3>
+            <p>Bacon's account of reformed induction assumes that by a sufficiently patient and systematic survey of nature, the understanding can arrive at the form of any phenomenon. The obstacles to knowledge are psychological (the Idols) and methodological (premature generalization). They are not, in principle, <em>logical</em>. There is a valid inference waiting at the end of the procedure, connecting careful enumeration to a universal claim about nature.</p>
+          </div>
+          <div class="context-block">
+            <h3>Hume's Intervention</h3>
+            <p>Hume's challenge has two stages. First: what we observe is never causal necessity — only sequence. The idea of necessary connection is a sentiment of the mind, not a copy of any impression of the world. Second: the inference from observed to unobserved instances — the uniformity of nature — cannot be established by demonstration (its denial is not a contradiction) or by experience (that would be circular). The gap Bacon never acknowledged is logically unbridgeable.</p>
+          </div>
+        </div>
+
+        <div class="segment-dialogue-col">
+          <div class="dialogue-block">
+            <h3>Dialogue</h3>
+            <div class="dialogue-exchange">
+              <div class="dialogue-turn bacon-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Bacon</strong>
+                </div>
+                <blockquote>You seem to demand of natural knowledge a certainty that belongs only to mathematics. My tables of presence and absence do not claim to yield deductive proof; they yield reliable, corrigible knowledge of <em>forms</em>. Is it not sufficient that the method improves our grasp of nature progressively, even if it does not produce the irresistible certainty of a syllogism?</blockquote>
+              </div>
+              <div class="dialogue-turn hume-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Hume</strong>
+                </div>
+                <blockquote>The question is not whether the method improves our grasp in practice — I grant that it does, and that is a fact of considerable psychological interest. The question is whether the inference it licenses is <em>rational</em>. When you have filled your table with a thousand instances of heat accompanying light, you infer that heat <em>always</em> accompanies light. But what principle of reason permits that inference? The thousand instances are all past; the claim covers every future instance as well.</blockquote>
+              </div>
+              <div class="dialogue-turn bacon-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Bacon</strong>
+                </div>
+                <blockquote>Surely the consistency of nature is itself established by experience — we have never encountered a truly arbitrary world, where causes operate one day but not the next. The regularity of nature is the best-attested fact we possess.</blockquote>
+              </div>
+              <div class="dialogue-turn hume-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Hume</strong>
+                </div>
+                <blockquote>That the world has been regular <em>up to now</em> is indeed well-attested. But notice what you are doing: you are using the past regularity of nature to argue that nature will continue to be regular — which is precisely the inference whose rational authority is in question. The custom of expecting regularity is so deeply ingrained that we mistake it for a demonstration. What I am calling attention to is the <em>nature</em> of that expectation: it is a habit of the mind, not a dictate of reason.</blockquote>
+              </div>
+            </div>
+          </div>
+
+          <div class="shift-block">
+            <h3>Conceptual Shift</h3>
+            <p>The problem of induction is now fully in view as a <em>logical</em> problem, not merely a practical one. Scientific inference is not simply difficult to perform correctly — it is, in a precise sense, rationally unjustifiable by the lights of the empiricist framework Bacon and Hume share. The aspiration to foundational certainty for natural knowledge collapses.</p>
+          </div>
+
+          <div class="resolution-grid">
+            <div class="resolution-block gained">
+              <h4>What This Makes Possible</h4>
+              <p>The clear separation between the <em>psychological</em> story of how we form scientific beliefs and the <em>normative</em> story of what would justify them. This distinction — between context of discovery and context of justification — will organize much of subsequent philosophy of science.</p>
+            </div>
+            <div class="resolution-block unresolved">
+              <h4>What Remains Unresolved</h4>
+              <p>If causal necessity is a projection of the mind, then Newtonian mechanics — which speaks throughout of forces <em>compelling</em> bodies to move — seems to rest on a philosophical confusion. Either Newton's laws are merely reliable regularities, or there is something about scientific knowledge that Hume's framework cannot accommodate.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: SEGMENT 3 ===== -->
+    <section class="content-section hidden" id="seg3" data-section="seg3">
+      <div class="section-header">
+        <div class="section-kicker">Act II → Act III · The Transcendental Turn</div>
+        <h2 class="section-title">Segment 3: Kant responds to Hume</h2>
+      </div>
+
+      <div class="segment-layout">
+        <div class="segment-context-col">
+          <div class="context-block">
+            <h3>Historical Problem</h3>
+            <p>By the 1780s, the philosophical situation was acute. Hume had established, to the satisfaction of many, that empiricism taken seriously leads to a skepticism it cannot defeat. Yet Newtonian mechanics stood as an apparently indestructible body of knowledge — universal, necessary, mathematically precise, empirically confirmed. If Hume was right, Newton's causal laws were not genuinely necessary — they were well-confirmed habits of expectation. But this seemed to most serious thinkers a <em>reductio</em> rather than a conclusion. Kant, awakened from his "dogmatic slumber" by Hume, argued that the error lay not in Newton but in the empiricist framework from which Hume drew his skeptical conclusions.</p>
+          </div>
+          <div class="context-block">
+            <h3>Position Being Challenged</h3>
+            <p>Hume's argument stands on two pillars: that all genuine concepts derive from prior impressions (so the idea of necessary connection is fictitious), and that inductive inference cannot be rationally justified (so the uniformity of nature cannot be established). Together, these support the conclusion that causality is a habit of mind, not a feature of the world, and that natural science has no claim to necessity.</p>
+          </div>
+          <div class="context-block">
+            <h3>Kant's Intervention</h3>
+            <p>Kant challenges the first pillar — the assumption that the mind is passive and its concepts derived from impressions. He argues that certain concepts — the pure categories of the understanding, including causality — are conditions of the possibility of experience itself. Without applying the category of causality, the mind cannot constitute a coherent temporal order of events. To remove causality is not to arrive at purer experience; it is to arrive at an unordered flux with no temporal structure at all.</p>
+          </div>
+        </div>
+
+        <div class="segment-dialogue-col">
+          <div class="dialogue-block">
+            <h3>Dialogue</h3>
+            <div class="dialogue-exchange">
+              <div class="dialogue-turn hume-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Hume</strong>
+                </div>
+                <blockquote>I have argued carefully, and I believe conclusively, that when you examine the impression from which your idea of causal necessity is supposed to derive, you find nothing in the objects — only sequence, only conjunction. The feeling of necessity is generated in the observer, not found in the world. What basis do you have for disputing this analysis?</blockquote>
+              </div>
+              <div class="dialogue-turn kant-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Kant</strong>
+                </div>
+                <blockquote>I accept — and insist — that causal necessity is not found simply "in the objects" as they are in themselves. But this concession does not lead where you suppose. You assume the only alternative to finding necessity in objects is to locate it in a habit of the mind — a psychological residue of repeated experience. I am proposing a third possibility: that causality is a <em>condition of the possibility of experience itself</em>. Without it, you would not have an ordered experience to be skeptical about.</blockquote>
+              </div>
+              <div class="dialogue-turn hume-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Hume</strong>
+                </div>
+                <blockquote>But this merely relocates the problem. If causality is a rule the mind imposes rather than a structure the mind discovers, then your knowledge of the causal order of nature is knowledge of how you have organized your experience — not of how things stand independently of that organization. You have secured necessity at the price of contact with the world.</blockquote>
+              </div>
+              <div class="dialogue-turn kant-turn">
+                <div class="speaker-label">
+                  <span class="speaker-dot"></span>
+                  <strong>Kant</strong>
+                </div>
+                <blockquote>The price is real, and I do not conceal it. What I secure is the necessity and universality of causal judgments <em>within the domain of possible experience</em> — the only domain where legitimate theoretical knowledge is possible. What you demand — knowledge of things as they are <em>in themselves</em>, independent of any cognitive framework — is precisely what I am arguing cannot be had. This is not a deficiency in my system; it is a result of taking seriously the question of what knowledge requires.</blockquote>
+              </div>
+            </div>
+          </div>
+
+          <div class="shift-block">
+            <h3>Conceptual Shift</h3>
+            <p>The locus of necessity shifts once more — from the world's own structure (Aristotle), to the method of interrogating it (Bacon), to the habits of the observer (Hume), to the constitutive activity of the knowing subject (Kant). Scientific knowledge is now neither discovered nor merely habituated — it is <em>constituted</em>: actively organized by a mind whose structure is the condition of the very experience it seeks to understand.</p>
+          </div>
+
+          <div class="resolution-grid">
+            <div class="resolution-block gained">
+              <h4>What This Makes Possible</h4>
+              <p>The idea that philosophy of science is an inquiry into the <em>a priori</em> conditions any science must presuppose. It also opens the question — pressed urgently by Kant's successors — of whether those conditions are fixed and universal or themselves subject to revision.</p>
+            </div>
+            <div class="resolution-block unresolved">
+              <h4>What Remains Unresolved</h4>
+              <p>If the thing-in-itself is unknowable in principle, in what sense is science <em>about</em> anything beyond the mind's own organization? The Kantian solution saves Newton but seals knowledge inside the phenomenal world — and it remains genuinely unclear whether that world is a discovery, a construction, or both.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: TENSIONS ===== -->
+    <section class="content-section hidden" id="tensions" data-section="tensions">
+      <div class="section-header">
+        <div class="section-kicker">Synthesis · Through-Line Analysis</div>
+        <h2 class="section-title">Recurring Tensions</h2>
+        <p class="section-desc">These four tensions thread through every transition. They are not resolved — they are transformed. Tracking them is the deepest way to read the dialectic.</p>
+      </div>
+
+      <div class="tensions-grid">
+
+        <div class="tension-card">
+          <div class="tension-number">01</div>
+          <h3 class="tension-title">Reason vs. Experience</h3>
+          <div class="tension-arc">
+            <div class="arc-step">
+              <span class="arc-name">Aristotle</span>
+              <p>Rationalist in logical structure — certainty derives from the necessity of demonstration; induction merely brings the intellect to the point where it can perform it.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Bacon</span>
+              <p>Shifts weight toward experience decisively. Reason's role is methodological rather than foundational — a bridle, not a source.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Hume</span>
+              <p>Radicalizes the experiential commitment: reason cannot cross the gap between observed instances and universal law. Experience stands alone — and alone, it cannot justify itself.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Kant</span>
+              <p>Refuses the opposition itself. Reason structures experience; the categories are the very medium through which coherent experience becomes possible. The tension is relocated — not dissolved.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tension-card">
+          <div class="tension-number">02</div>
+          <h3 class="tension-title">Certainty vs. Fallibility</h3>
+          <div class="tension-arc">
+            <div class="arc-step">
+              <span class="arc-name">Aristotle</span>
+              <p>Sets the standard at its highest: <em>episteme</em> is of what cannot be otherwise. Anything short of this is opinion, not science.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Bacon</span>
+              <p>Lowers the bar in practice, though without announcing it philosophically. Reformed induction yields reliable, revisable knowledge — not necessary truth.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Hume</span>
+              <p>Makes fallibility explicit and irreducible. No empirical claim has logical certainty. The appearance of certainty in our causal beliefs is a psychological illusion.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Kant</span>
+              <p>Partial rehabilitation — causal judgments within possible experience are necessarily and universally true — but only within that domain. The certainty is transcendental, not metaphysical.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tension-card">
+          <div class="tension-number">03</div>
+          <h3 class="tension-title">The Knower vs. Nature as It Is</h3>
+          <div class="tension-arc">
+            <div class="arc-step">
+              <span class="arc-name">Aristotle</span>
+              <p>The relation between knower and nature is direct and, in principle, transparent. The intellect is made to know being. The subject is not a problem — it is the solution.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Bacon</span>
+              <p>Introduces the knowing subject as a <em>problem</em> for the first time. The Idols systematically distort perception — the individual mind must be disciplined before it can function as a reliable instrument.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Hume</span>
+              <p>Deepens this: causality is not in the world but projected by the mind, and the subject cannot step outside its own habits of association to verify that nature corresponds to its expectations.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Kant</span>
+              <p>The subject's constitutive role is not merely an obstacle but the <em>condition of knowledge</em>. The question of what stands beyond that constitution is left permanently open.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tension-card">
+          <div class="tension-number">04</div>
+          <h3 class="tension-title">What Method Is Supposed to Guarantee</h3>
+          <div class="tension-arc">
+            <div class="arc-step">
+              <span class="arc-name">Aristotle</span>
+              <p>The syllogism, applied to known first principles, guarantees <em>necessity</em>. Method is the formal expression of the intellect's proper activity.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Bacon</span>
+              <p>Method's task is purgation and discipline. It guarantees <em>reliability</em>, not certainty. Its product is corrigible rather than final.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Hume</span>
+              <p>Method can guarantee nothing of logical consequence. However rigorous the inductive procedure, it cannot bridge the gap between observed instances and universal law.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Kant</span>
+              <p>Method must be supplemented by a prior inquiry: what the cognitive apparatus brings to experience — the transcendental conditions of any knowledge. Method is a refinement of activities whose preconditions philosophy must first uncover.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="tensions-coda">
+        <p>The question of what method <em>can</em> guarantee — whether anything at all — will be the organizing question of philosophy of science across the next two centuries: from Mill to the Vienna Circle, from Popper's falsificationism to Kuhn's paradigms, to Feyerabend's epistemological anarchism.</p>
+      </div>
+
+      <div class="section-header" style="margin-top: var(--space-16);">
+        <div class="section-kicker">Acts III–V · Continuation</div>
+        <h2 class="section-title">Tensions Through Popper to Feyerabend</h2>
+        <p class="section-desc">The same four tensions continue — but each thinker reconfigures what is at stake rather than simply advancing the previous position.</p>
+      </div>
+
+      <div class="tensions-grid">
+
+        <div class="tension-card">
+          <div class="tension-number">01</div>
+          <h3 class="tension-title">Reason vs. Experience</h3>
+          <div class="tension-arc">
+            <div class="arc-step">
+              <span class="arc-name">Popper</span>
+              <p>Reconceives the opposition as conjecture vs. test: reason generates bold hypotheses that go beyond available evidence, and experience — in the form of critical tests — provides the sole legitimate means of eliminating them. Neither alone generates scientific knowledge. The aspiration to a priori certainty is simply abandoned.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Kuhn</span>
+              <p>Historicizes both sides. The paradigm determines what counts as a legitimate observational test and what counts as reasonable inference — so neither "experience" nor "reason" is theory-neutral. The opposition between them is internal to a framework, not a neutral vantage point above all frameworks.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Lakatos</span>
+              <p>Attempts to rehabilitate reason in the form of rational appraisal — retrospective judgment that a programme is progressive or degenerating. This is reason exercised over time, accountable to the historical record of confirmed novel predictions, rather than operating a priori.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Feyerabend</span>
+              <p>Neither reason nor experience, in any philosophically tidy form, accounts for the most creative episodes in the history of science. What drove those episodes was less tractable: the willingness to hold onto a framework in defiance of current evidence. Whether this is a form of practical reason or the dissolution of the reason-experience framework altogether remains genuinely open.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tension-card">
+          <div class="tension-number">02</div>
+          <h3 class="tension-title">Certainty vs. Fallibility</h3>
+          <div class="tension-arc">
+            <div class="arc-step">
+              <span class="arc-name">Popper</span>
+              <p>Makes the embrace of fallibility explicit and methodological. Corroboration is not certainty — it is the record of a conjecture's survival, which leaves it perpetually exposed to future refutation. Fallibilism is not a deficiency of science but its defining virtue: a science that risked nothing could not be a science.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Kuhn</span>
+              <p>Introduces a different dimension: not the fallibility of individual theories but the fallibility of the <em>standards of assessment</em> themselves. Each paradigm generates its own criteria of success, and those criteria change in revolutions. The framework within which fallibility is assessed is itself fallible.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Lakatos</span>
+              <p>Tries to recover a fallibilist but rational standard: theories, programmes, and even the retrospective judgment that a programme was progressive are all subject to revision. But the progressive-degenerating criterion itself is presented as more stable than any particular scientific theory.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Feyerabend</span>
+              <p>Extends fallibilism to the standards of appraisal themselves, including Lakatos's. No methodological criterion has proven immune to historical refutation. Fallibilism has consumed not only the content of science but the meta-level criteria by which scientific content is assessed — leaving a radical intellectual humility that is difficult to make practically useful.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tension-card">
+          <div class="tension-number">03</div>
+          <h3 class="tension-title">The Knower vs. Nature as It Is</h3>
+          <div class="tension-arc">
+            <div class="arc-step">
+              <span class="arc-name">Popper</span>
+              <p>Redirects the tension: objectivity belongs not to individual knowers but to the <em>critical community</em>. Scientific knowledge is objective because claims are subjected to public, intersubjective testing. Objectivity is a social and institutional achievement, not a feature of any individual's cognitive apparatus.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Kuhn</span>
+              <p>Complicates the community account: the scientific community is not a neutral testing ground but a tradition-constituted body sharing a paradigm. In revolutionary periods the community splits, with adherents of competing paradigms arguing from incommensurable starting points. The knowing community and nature are no longer transparent to each other even when inquiry is communal.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Lakatos</span>
+              <p>Makes the community's judgments explicitly evaluable through rational reconstruction. The individual knower and the community are assessed together against the historical record — but the standard of assessment remains external to the community being assessed.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Feyerabend</span>
+              <p>Introduces the political dimension: the scientific community is a social institution with power over other institutions. The question of the knowing community's relationship to nature is inseparable from the question of science's relationship to the societies it operates in. The individual knower — the citizen told to defer to scientific authority — reappears as a political actor whose epistemic autonomy is at stake.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="tension-card">
+          <div class="tension-number">04</div>
+          <h3 class="tension-title">What Method Is Supposed to Guarantee</h3>
+          <div class="tension-arc">
+            <div class="arc-step">
+              <span class="arc-name">Popper</span>
+              <p>Method must guarantee <em>testability</em>, not truth. A method that produces only unfalsifiable claims is no scientific method at all. What falsificationism guarantees is not the truth of surviving theories but the scientific character of the enterprise — that the claims being made are ones that could, in principle, be shown to be wrong.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Kuhn</span>
+              <p>Method cannot guarantee the conditions for its own application. Without a paradigm specifying what a legitimate test looks like, falsificationism has no purchase. What normal scientific method guarantees is not paradigm-falsifiability but the productivity of puzzle-solving within an established framework.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Lakatos</span>
+              <p>Splits method into two functions: real-time guidance of individual decisions (which no method can reliably provide) and retrospective rational reconstruction of programmes (which his methodology can provide). Method now guarantees <em>intelligibility</em> — the capacity to show that the history of science is largely rational — rather than certainty or testability.</p>
+            </div>
+            <div class="arc-step">
+              <span class="arc-name">Feyerabend</span>
+              <p>Method guarantees nothing — not truth, not progress, not even the retrospective intelligibility of history. Every proposed methodological norm has been productively violated by the scientists we most admire. Method is the institutional formalization of past successes — a conservative force masquerading as a rational criterion. Whether this means method is dispensable or that we need a richer account of methodological reasoning remains, at the close of this arc, genuinely and productively unresolved.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="tensions-coda" style="margin-top: var(--space-8);">
+        <p>At the close of Acts III–V, the philosophy of science has moved from asking whether science is rational to asking what kind of rationality science embodies — and whether that rationality can be specified in advance or only recognized in retrospect. The question of whose knowledge counts, under what institutional conditions, and by whose criteria, is the inheritance this tradition hands to contemporary philosophy of science, feminist epistemology, science studies, and the democratic theory of expertise.</p>
+      </div>
+    </section>
+
+
+    <!-- ===== SECTION: PROFILES ACT III-V ===== -->
+    <section class="content-section hidden" id="profiles2" data-section="profiles2">
+      <div class="section-header">
+        <div class="section-kicker">Acts III–V · Method, History, and Anarchy</div>
+        <h2 class="section-title">Philosopher Profiles — Popper to Feyerabend</h2>
+        <p class="section-desc">The second arc inherits Kant's legacy and redirects attention from the conditions of possible experience to the conditions of actual scientific practice. The question shifts: not "what makes scientific knowledge possible in principle?" but "how does science produce, appraise, and overthrow its claims — and what norms, if any, govern that process?"</p>
+      </div>
+
+      <div class="profile-grid">
+
+        <article class="profile-card" id="popper">
+          <div class="profile-era">1902–1994</div>
+          <h3 class="profile-name">Karl Popper</h3>
+          <div class="profile-tag">The Logic of Critical Testing</div>
+          <div class="profile-claims">
+            <h4>Core Claims</h4>
+            <ol>
+              <li>The central problem of philosophy of science is <em>demarcation</em>: what distinguishes science from non-science? The answer is falsifiability — a claim is scientific if and only if it is in principle refutable by observable evidence. A theory consistent with every possible observation is not maximally confirmed; it is empirically empty.</li>
+              <li>Induction is not the logic of science. Hume's problem is not to be solved but dissolved. Science proceeds by bold conjectures followed by severe attempts at refutation — not by accumulating confirming instances. The logical asymmetry is decisive: while no number of confirmations entails a universal statement, a single genuine counterexample falsifies it.</li>
+              <li>Scientific knowledge grows through <em>corroboration under testing</em>, never through proof. Our best theories are those that have survived the most severe attempted refutations — but survival is not confirmation of truth. All theories remain permanently exposed to the next critical test.</li>
+              <li>The demarcation criterion has normative implications: psychoanalysis and certain formulations of Marxist historical theory are not scientific — not because they are false but because they are unfalsifiable. They explain everything, and therefore risk nothing.</li>
+              <li>The rationality of science is the rationality of critical argument — the institutionalized willingness to expose claims to refutation and revise them in light of evidence. This is the norm that distinguishes science from dogma.</li>
+            </ol>
+          </div>
+          <div class="profile-tension">
+            <h4>Unresolved Tension</h4>
+            <p>Popper's falsifiability criterion applies to individual statements, but actual scientific tests always involve a web of auxiliary hypotheses. When a prediction fails, logic alone cannot determine which component to revise. The decision is methodological, and at the limit, underdetermined by logic — which Popper acknowledged but did not fully resolve.</p>
+          </div>
+          <div class="profile-handoff">
+            <span class="handoff-label">What Kuhn finds intolerable:</span>
+            <p>That Popper's account of science as continuous critical testing bears no resemblance to how scientists actually work. Most scientists, most of the time, do not attempt to falsify their fundamental assumptions — they work within them, treating anomalies as puzzles to be solved rather than refutations to be accepted.</p>
+          </div>
+        </article>
+
+        <article class="profile-card" id="kuhn">
+          <div class="profile-era">1922–1996</div>
+          <h3 class="profile-name">Thomas Kuhn</h3>
+          <div class="profile-tag">Science as Historical Practice</div>
+          <div class="profile-claims">
+            <h4>Core Claims</h4>
+            <ol>
+              <li>The unit of scientific practice is not the individual conjecture but the <em>paradigm</em>: the constellation of shared commitments, exemplary problem solutions, instruments, and values that define legitimate scientific work within a discipline.</li>
+              <li><em>Normal science</em> is puzzle-solving within a paradigm, not continuous testing of its foundations. Scientists take the paradigm for granted and work to extend and articulate it. Anomalies are not immediately treated as refutations; they are set aside or explained away until they become unmanageable.</li>
+              <li>Scientific revolutions occur when anomalies accumulate until the paradigm enters a state of crisis — and a competing paradigm becomes available that reconceives the problem space itself.</li>
+              <li>Paradigm shifts involve a <em>gestalt switch</em>: the world scientists work in literally changes. <em>Incommensurability</em> between paradigms means adherents of rival frameworks may, in a precise sense, be speaking past each other — their basic terms do not have equivalent referents.</li>
+              <li>Progress in science is real but not linear. Post-revolutionary science solves problems the old paradigm could not — but it does not necessarily converge on an ultimate description of reality. The idea of science approaching truth in a theory-neutral sense is an artifact of the victor's history.</li>
+            </ol>
+          </div>
+          <div class="profile-tension">
+            <h4>Unresolved Tension</h4>
+            <p>Kuhn's account of incommensurability makes scientific revolutions look, to critics, like mob psychology — the community changes its mind for sociological rather than purely rational reasons. Kuhn never fully resolved the tension between the descriptive claim (this is how science works) and the normative question (does this constitute rational progress?).</p>
+          </div>
+          <div class="profile-handoff">
+            <span class="handoff-label">What Lakatos finds intolerable:</span>
+            <p>That Kuhn's account provides no rational criteria for choosing between competing paradigms — that "paradigm shift" is at best an explanation of what happened and at worst a sophisticated endorsement of scientific irrationalism.</p>
+          </div>
+        </article>
+
+        <article class="profile-card" id="lakatos">
+          <div class="profile-era">1922–1974</div>
+          <h3 class="profile-name">Imre Lakatos</h3>
+          <div class="profile-tag">Research Programmes and Rational Reconstruction</div>
+          <div class="profile-claims">
+            <h4>Core Claims</h4>
+            <ol>
+              <li>The unit of rational appraisal is neither the individual hypothesis (Popper) nor the paradigm (Kuhn) but the <em>scientific research programme</em>: a sequence of theories sharing a <em>hard core</em> of fundamental assumptions, protected by a belt of auxiliary hypotheses that absorb empirical pressure.</li>
+              <li>The hard core is held immune from falsification by methodological decision. The <em>protective belt</em> is modified in response to anomalies — but the hard core is not abandoned until the programme degenerates or a progressive rival appears.</li>
+              <li>A programme is <em>progressive</em> if its belt modifications lead to novel confirmed predictions; it is <em>degenerating</em> if they produce only post-hoc accommodations of known anomalies. This distinction is the criterion of rational appraisal that Kuhn lacks.</li>
+              <li><em>Rational reconstruction</em> of science: the actual history (with its false starts, social pressures, and delayed recognitions) can be shown to be, in its large outlines, accountable to rational criteria. History that does not fit is "externalized" as sociology.</li>
+              <li>Sophisticated falsificationism: theories are not abandoned at the first anomaly but protected while the programme remains progressive. Scientists who persist in an anomaly-laden programme are not being irrational; they are making a methodological bet.</li>
+            </ol>
+          </div>
+          <div class="profile-tension">
+            <h4>Unresolved Tension</h4>
+            <p>The progressive-degenerating distinction can only be made in retrospect. Lakatos provides no real-time criterion for when to abandon a programme — the methodology is a tool of rational reconstruction, not a decision procedure. This makes it descriptively powerful but practically inert for working scientists.</p>
+          </div>
+          <div class="profile-handoff">
+            <span class="handoff-label">What Feyerabend finds intolerable:</span>
+            <p>That Lakatos's rational reconstruction retrospectively endorses whatever succeeded — making "progressive" a label for the winner rather than a criterion that could have guided anyone at the time. The history of science is messier, and more fruitful, than any normative methodology can contain.</p>
+          </div>
+        </article>
+
+        <article class="profile-card" id="feyerabend">
+          <div class="profile-era">1924–1994</div>
+          <h3 class="profile-name">Paul Feyerabend</h3>
+          <div class="profile-tag">Against Method — Epistemological Anarchism</div>
+          <div class="profile-claims">
+            <h4>Core Claims</h4>
+            <ol>
+              <li>The history of science shows that every methodological rule — Popper's falsifiability, Lakatos's progressiveness, Bacon's reformed induction — has been violated by scientists whose rule-breaking was precisely what made their discoveries possible. Galileo, defending Copernicanism, violated almost every canon of sound empirical reasoning — and was right.</li>
+              <li>The only methodological principle consistent with the history of science is: <em>anything goes</em>. This is not a license for sloppiness — it is the recognition that no fixed method can be specified in advance that would not, if strictly applied, impede scientific development.</li>
+              <li>Scientific knowledge is not privileged over other forms of knowledge by any feature internal to its method — because there is no single, unified, rationally specifiable scientific method. Its authority is sociological, political, and institutional, not epistemological.</li>
+              <li>The <em>proliferation</em> of competing theories — even those that appear empirically refuted or epistemologically deviant — is epistemically valuable. Alternative frameworks generate unexpected critical leverage on entrenched assumptions that no well-behaved theory would expose.</li>
+              <li>The separation of science from the state — on analogy with the separation of church and state — is a genuine political goal. Citizens in a free society should not be compelled to accept scientific authority any more than priestly authority.</li>
+            </ol>
+          </div>
+          <div class="profile-tension">
+            <h4>Unresolved Tension</h4>
+            <p>If "anything goes," does this principle itself have any special authority? If scientific authority is purely sociological, Feyerabend's own critique appears to have no epistemic standing beyond personal preference. He embraced a form of relativism, but the political implications — especially for democratic governance of science — remain genuinely troubling and unresolved.</p>
+          </div>
+          <div class="profile-handoff">
+            <span class="handoff-label">What comes next:</span>
+            <p>Feyerabend's challenge provokes the development of science studies as an interdisciplinary field, feminist and postcolonial philosophy of science, and the democratic theory of scientific authority — all asking whose knowledge counts, under what conditions, and by whose criteria.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== SECTION: SEGMENT 4 ===== -->
+    <section class="content-section hidden" id="seg4" data-section="seg4">
+      <div class="section-header">
+        <div class="section-kicker">Act III · Science as Logic of Testing</div>
+        <h2 class="section-title">Segment 4: Popper responds to Kant</h2>
+      </div>
+
+      <div class="segment-layout">
+        <div class="segment-context-col">
+          <div class="context-block">
+            <h3>Historical Problem</h3>
+            <p>By the early twentieth century, the Vienna Circle — Carnap, Schlick, Neurath — had attempted to rehabilitate empiricism in logically rigorous form, grounding scientific meaning in <em>verifiable protocol statements</em>. The verification principle drew a sharp line between science and metaphysics. Popper, working at the margins of this movement, accepted the concern but rejected the solution. The historical provocation was pointed: Einstein's general relativity passed its first observational test in 1919, predicting the bending of light around the sun. Meanwhile, Freud's psychoanalysis and Adler's individual psychology could explain — post-hoc — virtually any human behavior. For Popper, the contrast was decisive.</p>
+          </div>
+          <div class="context-block">
+            <h3>Position Being Challenged</h3>
+            <p>Kant had secured the necessity of causal judgments by making causality a condition of possible experience — not a generalization from observation but a contribution of the understanding. The logical positivists, dissatisfied with the transcendental machinery, turned to the verification principle: a statement earns scientific credentials by being confirmable in principle by observation. But verification faces Hume's original problem in reverse: no finite set of confirming observations can logically establish a universal statement.</p>
+          </div>
+          <div class="context-block">
+            <h3>Popper's Intervention</h3>
+            <p>Replace verification with <em>falsification</em> as the criterion of demarcation. A claim is scientific not because it can be confirmed but because it takes a risk — it forbids some observable state of affairs, and if that state is observed, the theory must be revised or abandoned. The logical asymmetry is genuine: while no confirmations can verify a universal law, a single genuine counterexample falsifies it. Science proceeds not by accumulation of positive evidence but by bold conjecture followed by the severest possible attempts at refutation.</p>
+          </div>
+        </div>
+
+        <div class="segment-dialogue-col">
+          <div class="dialogue-block">
+            <h3>Dialogue</h3>
+            <div class="dialogue-exchange">
+              <div class="dialogue-turn kant-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Kant</strong></div>
+                <blockquote>You have displaced verification with falsification, and I grant the logical elegance of the asymmetry. But consider: when a prediction fails, it is never the theory alone that is tested — it is the theory together with background conditions, auxiliary hypotheses, instruments, and the interpretation of observations. A failed prediction tells you that <em>something</em> in this complex is wrong. Logic alone does not tell you which element bears the refutation. On what basis does the scientist decide?</blockquote>
+              </div>
+              <div class="dialogue-turn popper-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Popper</strong></div>
+                <blockquote>You are raising Duhem's point, and I do not evade it. The logic of falsification underdetermines the methodological response — the scientist's decision about where to locate the refutation is a <em>methodological</em> decision, not a logical entailment. The falsificationist framework provides the context within which judgment is exercised rationally: with an awareness of what one is staking and a genuine willingness to revise. A scientist who perpetually adjusts auxiliary hypotheses to protect a core theory must answer: is the programme still producing novel, testable predictions?</blockquote>
+              </div>
+              <div class="dialogue-turn kant-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Kant</strong></div>
+                <blockquote>But this is to introduce a normative standard — scientific honesty, the willingness to revise — that is not derivable from falsifiability alone. You have made the rationality of science dependent on the virtues of the scientist. Your criterion of demarcation, however logically clean, requires supplementation by a methodology of judgment that you have not fully specified.</blockquote>
+              </div>
+              <div class="dialogue-turn popper-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Popper</strong></div>
+                <blockquote>I accept that. The logic of falsification is necessary but not sufficient. What supplements it is the methodological rule that we <em>ought</em> to treat genuine refutations as refutations — that the scientist who refuses to acknowledge a decisive counterexample is failing not logically but rationally. Science is an institution governed by norms, and the central norm is: expose your claims to the most severe tests you can devise. Kant's transcendental conditions told us what any knowing subject must bring to experience; I am telling you what any <em>scientific</em> subject must bring to inquiry.</blockquote>
+              </div>
+            </div>
+          </div>
+
+          <div class="shift-block">
+            <h3>Conceptual Shift</h3>
+            <p>Science is reconceived as a practice governed not by the accumulation of supporting evidence but by the logic and ethics of critical testing. The aspiration to certainty — present from Aristotle through Kant — is explicitly abandoned. What makes a theory scientific is not what it has earned but what it has risked.</p>
+          </div>
+
+          <div class="resolution-grid">
+            <div class="resolution-block gained">
+              <h4>What This Makes Possible</h4>
+              <p>A principled demarcation between science and pseudo-science grounded in logical structure. The sharp separation between the context of discovery (psychological) and context of justification (logical). The philosophical question of whether the history of science actually conforms to this normative model.</p>
+            </div>
+            <div class="resolution-block unresolved">
+              <h4>What Remains Unresolved</h4>
+              <p>Popper's account is a normative ideal. Whether real scientists actually spend their careers exposing fundamental commitments to refutation — whether the model describes rather than prescribes — is a question Popper largely sets aside. This gap is the inheritance Kuhn will press.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: SEGMENT 5 ===== -->
+    <section class="content-section hidden" id="seg5" data-section="seg5">
+      <div class="section-header">
+        <div class="section-kicker">Act IV · Science as Historical Practice</div>
+        <h2 class="section-title">Segment 5: Kuhn responds to Popper</h2>
+      </div>
+
+      <div class="segment-layout">
+        <div class="segment-context-col">
+          <div class="context-block">
+            <h3>Historical Problem</h3>
+            <p>Popper's account was elaborated from the perspective of the philosopher evaluating theories from outside. Thomas Kuhn came to philosophy of science as a historian who had studied the Copernican revolution in detail and subsequently examined the development of mechanics, optics, and thermodynamics through primary sources. What struck Kuhn was not the congruence between the historical record and Popper's model — but the systematic divergence. Ptolemaic astronomers, Newtonian physicists, and phlogiston chemists did not spend their careers attempting to falsify their foundations. They worked productively <em>within</em> those foundations.</p>
+          </div>
+          <div class="context-block">
+            <h3>Position Being Challenged</h3>
+            <p>Popper treats science as a succession of bold conjectures subjected to critical testing — a continuous tournament of ideas. The rationality of science is the rationality of open critical argument, and the scientist who shields a fundamental commitment from falsification is failing methodologically. Normal scientific practice, on Popper's model, should be a permanent state of readiness for revision at any level of theory.</p>
+          </div>
+          <div class="context-block">
+            <h3>Kuhn's Intervention</h3>
+            <p>Popper's ideal, if strictly followed, would make productive scientific work impossible. Without a paradigm to specify what problems are worth solving, what methods are legitimate, and what counts as a genuine anomaly, science cannot accumulate. Normal science — the extension and articulation of a paradigm — is not irrational persistence; it is the condition under which science gets done. Revolutions, when they occur, do not follow Popper's logic either: the shift between paradigms involves the community reconceiving the problem space — a gestalt switch, not a logical inference from neutral evidence.</p>
+          </div>
+        </div>
+
+        <div class="segment-dialogue-col">
+          <div class="dialogue-block">
+            <h3>Dialogue</h3>
+            <div class="dialogue-exchange">
+              <div class="dialogue-turn popper-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Popper</strong></div>
+                <blockquote>I have argued that the willingness to expose one's claims to falsification is the mark of the rational scientist. You describe "normal science" — research within a paradigm insulated from fundamental challenge — and present this not as a failure of rationality but as the productive mode of scientific work. But by my lights, what you are calling normal science is dogmatism. The scientist who refuses to test the foundations is simply not doing science.</blockquote>
+              </div>
+              <div class="dialogue-turn kuhn-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Kuhn</strong></div>
+                <blockquote>You are right that normal scientists are not testing their foundations — that is precisely my point. But I resist the inference that they are therefore being irrational. The paradigm is not a hypothesis that could be compared against neutral evidence with an alternative; it is the framework within which hypotheses are framed. To demand that scientists permanently challenge the framework is to demand they work without any framework at all — which is not critical science but the absence of science. The productivity of normal science depends on the community's willingness to take the paradigm for granted and get on with the puzzles.</blockquote>
+              </div>
+              <div class="dialogue-turn popper-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Popper</strong></div>
+                <blockquote>But then what is the criterion for rational change? If scientists routinely protect their fundamental assumptions from falsification, and if paradigm shifts are not determined by the logic of refutation, what distinguishes a scientific revolution from a conversion experience? You seem to be leaving the rationality of science to the mercy of sociology.</blockquote>
+              </div>
+              <div class="dialogue-turn kuhn-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Kuhn</strong></div>
+                <blockquote>The rationality of science is not exhausted by the logic of refutation. There are good reasons, internal to scientific practice, for the behavior you are calling irrational. As for paradigm choice: scientists shift when a crisis makes the old framework untenable and a new one dissolves the standing anomalies. This is not arbitrary — but it is also not a logical inference from theory-neutral data. If that makes you uncomfortable, I would suggest that the discomfort reflects the limits of your model, not the irrationality of science.</blockquote>
+              </div>
+            </div>
+          </div>
+
+          <div class="shift-block">
+            <h3>Conceptual Shift</h3>
+            <p>Philosophy of science turns decisively toward the history of science as its primary data. Science is reconceived not as a logical enterprise evaluated by neutral methodological rules, but as a <em>historical practice</em> — a community-bound, paradigm-structured activity whose norms are internal to traditions and may themselves change in the course of scientific development.</p>
+          </div>
+
+          <div class="resolution-grid">
+            <div class="resolution-block gained">
+              <h4>What This Makes Possible</h4>
+              <p>The serious study of how scientific communities function — how anomalies are managed, how crises develop, how new members are trained. The sociology of knowledge becomes a legitimate contributor to understanding science, not merely an external description of it.</p>
+            </div>
+            <div class="resolution-block unresolved">
+              <h4>What Remains Unresolved</h4>
+              <p>If paradigm choice is not determined by logic or neutral evidence, is there any sense in which scientific history represents rational progress? Kuhn gestures toward an answer but never provides one that satisfies the critics. This is the problem Lakatos will attempt to solve.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: SEGMENT 6 ===== -->
+    <section class="content-section hidden" id="seg6" data-section="seg6">
+      <div class="section-header">
+        <div class="section-kicker">Act V · Competing Accounts of Rational Change</div>
+        <h2 class="section-title">Segment 6: Lakatos responds to Kuhn</h2>
+      </div>
+
+      <div class="segment-layout">
+        <div class="segment-context-col">
+          <div class="context-block">
+            <h3>Historical Problem</h3>
+            <p>Kuhn's <em>Structure of Scientific Revolutions</em> (1962) provoked immediate controversy across philosophy, history, and the social sciences. The concept of incommensurability was the central flashpoint: if rival paradigms cannot be compared against shared, theory-neutral evidence, then paradigm choice cannot be made on purely rational grounds. Critics charged that Kuhn had made scientific revolutions look like mob psychology. Lakatos, who had worked closely with Popper, was determined to find a middle path — acknowledging that naive falsificationism is historically untenable while maintaining that science is, in its large outlines, rationally intelligible.</p>
+          </div>
+          <div class="context-block">
+            <h3>Position Being Challenged</h3>
+            <p>Kuhn's paradigm model explains convincingly why scientists protect fundamental commitments against anomalies. But it leaves the choice between competing paradigms without rational grounding. If paradigm shift is driven by community consensus and gestalt switch rather than logic and evidence, then the history of science appears to be a sequence of sociological events that philosophy can describe but cannot evaluate. Rational appraisal seems to evaporate.</p>
+          </div>
+          <div class="context-block">
+            <h3>Lakatos's Intervention</h3>
+            <p>Replace both the individual conjecture (Popper) and the paradigm (Kuhn) with the <em>scientific research programme</em> as the unit of appraisal. The hard core / protective belt distinction explains why Popperian falsification does not operate at the level of individual anomalies. The <em>progressive-degenerating</em> distinction provides the rational criterion Kuhn lacks: a programme is rational to persist in when it generates novel confirmed predictions, and rational to abandon when it produces only post-hoc accommodations. The assessment is comparative and longitudinal — not triggered by any single anomaly.</p>
+          </div>
+        </div>
+
+        <div class="segment-dialogue-col">
+          <div class="dialogue-block">
+            <h3>Dialogue</h3>
+            <div class="dialogue-exchange">
+              <div class="dialogue-turn kuhn-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Kuhn</strong></div>
+                <blockquote>You have introduced the progressive-degenerating distinction as your criterion of rational appraisal. But I want to press you: how does a scientist, working in the middle of a programme's development, know whether a current setback is the beginning of degeneration or merely a temporary anomaly the programme will shortly absorb? Your criterion is perfectly applicable in retrospect. Is it available in real time?</blockquote>
+              </div>
+              <div class="dialogue-turn lakatos-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Lakatos</strong></div>
+                <blockquote>I will not pretend the difficulty is smaller than it is. The progressive-degenerating distinction is clearest in retrospect — the full appraisal of a programme requires a temporal perspective a scientist in the midst of it cannot fully possess. But notice what follows from this, and what does not. It follows that real-time decisions involve genuine uncertainty and reasonable disagreement. It does not follow that the distinction is illusory, or that the history of science is therefore irrational. Rational reconstruction — showing that the community's eventual judgment was not arbitrary — is valuable even if it cannot function as a real-time decision procedure.</blockquote>
+              </div>
+              <div class="dialogue-turn kuhn-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Kuhn</strong></div>
+                <blockquote>What troubles me is this: you distinguish the internal history — the rational account — from the external history — the sociology that explains what falls outside it. Whatever in the historical record looks rational, you reconstruct as internal; whatever looks irrational, you externalize as sociology. The reconstruction is retrospective and the criterion of what counts as rational is determined by the outcome. That is not rational reconstruction; it is rationalization.</blockquote>
+              </div>
+              <div class="dialogue-turn lakatos-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Lakatos</strong></div>
+                <blockquote>The charge has force, and I take it seriously. But consider the alternative. Kuhn's account offers no criterion at all — the shift to a new paradigm is explained by community sociology, full stop. My account offers a criterion that is imperfect and retrospective but genuinely evaluative: it identifies what makes one programme better than another in terms of its record of prediction and confirmation. An imperfect rational criterion is not the same as no criterion at all.</blockquote>
+              </div>
+            </div>
+          </div>
+
+          <div class="shift-block">
+            <h3>Conceptual Shift</h3>
+            <p>Philosophy of science acquires a new unit of analysis — the research programme — and a new temporal dimension: rational appraisal is no longer a snapshot comparison of theories against evidence but a longitudinal assessment of a programme's record over time. Science is rational not because each decision is dictated by logic but because the community's long-run judgments can, in most cases, be shown to track genuine scientific progress.</p>
+          </div>
+
+          <div class="resolution-grid">
+            <div class="resolution-block gained">
+              <h4>What This Makes Possible</h4>
+              <p>Detailed engagement between history and philosophy of science — the project of rational reconstruction — where philosophical criteria are tested against historical episodes and revised when they fail. A more nuanced account of how scientific fields manage anomalies without collapsing into either naive falsificationism or Kuhnian sociology.</p>
+            </div>
+            <div class="resolution-block unresolved">
+              <h4>What Remains Unresolved</h4>
+              <p>The retrospective character of rational reconstruction leaves a permanent gap between the philosophical account and the practical situation of the working scientist. Lakatos provides no guidance for the scientist who must decide <em>now</em>, without hindsight, whether to persist or abandon. Feyerabend will press this gap until it becomes not a problem to be solved but a diagnosis of the entire project of scientific methodology.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SECTION: SEGMENT 7 ===== -->
+    <section class="content-section hidden" id="seg7" data-section="seg7">
+      <div class="section-header">
+        <div class="section-kicker">Act V · Methodological Pluralism and Epistemological Anarchism</div>
+        <h2 class="section-title">Segment 7: Feyerabend responds to Lakatos</h2>
+      </div>
+
+      <div class="segment-layout">
+        <div class="segment-context-col">
+          <div class="context-block">
+            <h3>Historical Problem</h3>
+            <p>Lakatos and Feyerabend were colleagues at the London School of Economics and had agreed to write a joint book — published posthumously after Lakatos died in 1974 as <em>For and Against Method</em>. Feyerabend's target was not Lakatos's specific criterion but the entire <em>project</em> of prescriptive methodology: the attempt to specify, in advance and in general terms, what rational scientific practice requires. His challenge was grounded in the history of science: the most important episodes in scientific knowledge were achieved by <em>violating</em>, not following, whatever methodological rules were in force at the time. The Galileo case was his central exhibit.</p>
+          </div>
+          <div class="context-block">
+            <h3>Position Being Challenged</h3>
+            <p>Lakatos's research programme methodology provides a rational account of theory change that is historically informed, accommodates anomaly-laden persistence, and offers the progressive-degenerating criterion for appraisal. The account is modest — it does not claim to provide a real-time decision procedure — but it does claim to provide a genuinely evaluative framework within which the community's long-run judgments can be assessed as rational. Science is the most rational institution we have, and its rationality can be shown by careful historical and philosophical work.</p>
+          </div>
+          <div class="context-block">
+            <h3>Feyerabend's Intervention</h3>
+            <p>The Galileo case: Galileo retained Copernicanism in the face of unresolved anomalies (the tower argument, no observed stellar parallax); he used the telescope while acknowledging it produced systematic distortions in other contexts; he employed rhetorical strategies that belong to persuasion rather than demonstration; he argued from a theory of inertia that did not yet exist. On Lakatos's criterion, the Copernican programme at that moment was arguably degenerating. What Galileo did was refuse to let the current state of evidence determine what was worth fighting for. The lesson: no fixed methodology could have licensed what Galileo did — which means the most creative episodes of scientific progress required precisely the freedom to violate whatever rules were in force. Politically: if science has no uniquely rational method, its claim to special institutional authority rests on power, not epistemology.</p>
+          </div>
+        </div>
+
+        <div class="segment-dialogue-col">
+          <div class="dialogue-block">
+            <h3>Dialogue</h3>
+            <div class="dialogue-exchange">
+              <div class="dialogue-turn lakatos-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Lakatos</strong></div>
+                <blockquote>My claim is not that scientists consciously applied the methodology of research programmes as a decision procedure — it is that the history of science, viewed retrospectively, can be shown to be largely rational in terms of the progressive-degenerating criterion. The reconstruction does not have to have been available to the scientists at the time. Why does the retrospective character of the account undermine it?</blockquote>
+              </div>
+              <div class="dialogue-turn feyerabend-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Feyerabend</strong></div>
+                <blockquote>Because a retrospective account that can accommodate any outcome is not an account of rationality — it is a machine for producing the <em>appearance</em> of rationality after the fact. When science succeeds, you find a progressive programme behind it; when it fails, you find degeneration. The criterion tracks success, and success is what we were already using to identify the science worth reconstructing. You have not shown that the history of science is rational; you have shown that it can be redescribed in rational-sounding language.</blockquote>
+              </div>
+              <div class="dialogue-turn lakatos-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Lakatos</strong></div>
+                <blockquote>"Progressive" does not simply mean "successful in the end." A programme is progressive if it generates novel predictions that are confirmed — predictions not used to construct the belt adjustments. When I reconstruct the Newtonian programme as progressive, I am pointing to specific confirmed predictions — the return of Halley's comet, the perturbations of Uranus — that were genuinely novel. That is not rationalization.</blockquote>
+              </div>
+              <div class="dialogue-turn feyerabend-turn">
+                <div class="speaker-label"><span class="speaker-dot"></span><strong>Feyerabend</strong></div>
+                <blockquote>And when Galileo defended Copernicanism before those confirmations were available — before Newtonian mechanics existed to handle the anomalies? Your criterion, applied rigorously at that moment, would have said: degenerating programme, abandon it. The historically crucial thing Galileo did was refuse that advice. That refusal was not irrational; it was the exercise of a scientific imagination no methodology can legislate for. A methodology that would have licensed Galileo to do what Galileo did would have to be so permissive as to amount to: <em>anything goes</em>. And that is not a methodological rule — it is the honest acknowledgment that science is a human practice that exceeds its own formalizations.</blockquote>
+              </div>
+            </div>
+          </div>
+
+          <div class="shift-block">
+            <h3>Conceptual Shift</h3>
+            <p>Philosophy of science arrives at a genuine crisis of self-confidence. If no methodology can be specified that would have guided the most important scientific episodes and been more reliable than its alternatives, then the project of prescriptive philosophy of science may be not merely premature but confused. What remains is either a purely descriptive project (history and sociology of science) or a political one (the democratic governance of scientific authority).</p>
+          </div>
+
+          <div class="resolution-grid">
+            <div class="resolution-block gained">
+              <h4>What This Makes Possible</h4>
+              <p>The development of science studies as an interdisciplinary field — history, sociology, anthropology, and philosophy in conversation. Feminist philosophy of science, postcolonial science studies, and other critiques that take seriously the question of whose knowledge counts and why. The political question of how a democratic society should relate to scientific authority becomes a legitimate philosophical question.</p>
+            </div>
+            <div class="resolution-block unresolved">
+              <h4>What Remains Unresolved</h4>
+              <p>If science has no uniquely rational method, it remains genuinely unclear how a democratic society should adjudicate disputes between scientific consensus and lay challenge — on vaccines, climate, contested psychological research. The epistemological anarchist's answer — let all traditions compete — is politically coherent but practically demanding. How to be epistemically humble about science without being epistemically reckless about it remains, at the close of this arc, firmly open.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+  <script src="philosopher.js"></script>
+  <script src="debate.js"></script>
+</body>
+</html>
